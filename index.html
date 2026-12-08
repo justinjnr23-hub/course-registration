@@ -6,7 +6,56 @@
     <title>Course Registration</title>
 </head>
 <body>
-    
+    <h1>Available Courses</h1>
+
+    <div id="courses">
+        <div class="course-card" data-course="JavaScript Fundamentals">
+            <h2>JavaScript Fundamentals</h2>
+            <button class="view-button">View Course</button>
+        </div>
+
+        <div class="course-card" data-course="React Fundamentals">
+            <h2>React Fundamentals</h2>
+            <button class="view-button">View Course</button>
+        </div>
+
+        <div class="course-card" data-course="Python Fundamentals">
+            <h2>Python Fundamentals</h2>
+            <button class="view-button">View Course</button>
+        </div>
+    </div>
+
+    <p id="courseMessage"></p>
+
+    <h2>Register for a Course</h2>
+
+    <form id="registrationForm">
+        <label for="studentName">Student Name</label>
+        <input type="text" id="studentName" required>
+
+        <label for="studentEmail">Email Address</label>
+        <input type="email" id="studentEmail" required>
+
+        <label for="selectedCourse">Select Course</label>
+        <select id="selectedCourse" required>
+            <option value="">Choose a course</option>
+            <option value="JavaScript Fundamentals">
+                JavaScript Fundamentals
+            </option>
+            <option value="React Fundamentals">
+                React Fundamentals
+            </option>
+            <option value="Python Fundamentals">
+                Python Fundamentals
+            </option>
+        </select>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <p id="registrationMessage"></p>
+
+    <script src="script.js"></script>
 
 
 
